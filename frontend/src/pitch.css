@@ -1,0 +1,95 @@
+.match-pitch {
+  padding: 22px;
+  overflow: hidden;
+}
+.pitch-heading,
+.pitch-teams {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.pitch-heading > span:last-child {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #a8c191;
+}
+.pitch-teams {
+  padding: 18px 0;
+  font-size: 12px;
+  color: #dce9cc;
+}
+.pitch-teams span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pitch-teams i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.home-kit {
+  background: #d4f777;
+}
+.away-kit {
+  background: #f4a36a;
+}
+.match-pitch svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+}
+.pitch-comment {
+  padding-top: 17px;
+  font-size: 13px;
+  color: #d9e9c8;
+  line-height: 1.7;
+  min-height: 68px;
+}
+.pitch-comment small {
+  display: block;
+  font-size: 9px;
+  color: #8ba67b;
+  letter-spacing: 0.5px;
+  margin-top: 5px;
+}
+.pitch-goal {
+  color: #d4f777;
+  font-weight: 700;
+}
+.overall-only-note {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #d3e5b6;
+}
+.catalog-mode-select {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #bdceac;
+}
+@media (max-width: 640px) {
+  .match-pitch {
+    padding: 15px 10px;
+  }
+  .pitch-teams {
+    font-size: 10px;
+    padding: 15px 4px;
+  }
+  .pitch-heading {
+    padding: 0 4px;
+  }
+  .pitch-comment {
+    font-size: 12px;
+    padding-left: 5px;
+  }
+  .pitch-heading > span:last-child {
+    font-size: 7px;
+  }
+}

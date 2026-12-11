@@ -1,0 +1,1198 @@
+{
+  "total": 170,
+  "available": 99,
+  "missing": 71,
+  "pending_credits": 99,
+  "players": [
+    {
+      "id": "M001",
+      "name": "Courtois",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M002",
+      "name": "Donnarumma",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M003",
+      "name": "Alisson",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M004",
+      "name": "Oblak",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M005",
+      "name": "David Raya",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M006",
+      "name": "Maignan",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M007",
+      "name": "Sommer",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M008",
+      "name": "Emiliano Martínez",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M009",
+      "name": "Ter Stegen",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M010",
+      "name": "Ederson",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M011",
+      "name": "Unai Simón",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M012",
+      "name": "Diogo Costa",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M013",
+      "name": "Kobel",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M014",
+      "name": "Neuer",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M015",
+      "name": "Mamardashvili",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M016",
+      "name": "Pickford",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M017",
+      "name": "Lunin",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M018",
+      "name": "Szczęsny",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M019",
+      "name": "Trubin",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M020",
+      "name": "Pope",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M021",
+      "name": "Vicario",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M022",
+      "name": "Robert Sánchez",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M023",
+      "name": "Lucas Chevalier",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M024",
+      "name": "Marco Carnesecchi",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M025",
+      "name": "Mile Svilar",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M026",
+      "name": "De Gea",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M027",
+      "name": "Alex Meret",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M028",
+      "name": "Michele Di Gregorio",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M029",
+      "name": "Lafont",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M030",
+      "name": "Ramsdale",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M031",
+      "name": "Gabriel Magalhães",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M032",
+      "name": "Achraf Hakimi",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M033",
+      "name": "Nuno Mendes",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M034",
+      "name": "Virgil van Dijk",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M035",
+      "name": "William Saliba",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M036",
+      "name": "Marquinhos",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M037",
+      "name": "Alessandro Bastoni",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M038",
+      "name": "Willian Pacho",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M039",
+      "name": "Rúben Dias",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M040",
+      "name": "Jonathan Tah",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M041",
+      "name": "Bremer",
+      "available": false,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M042",
+      "name": "Federico Dimarco",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M043",
+      "name": "Trent Alexander-Arnold",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M044",
+      "name": "Joško Gvardiol",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M045",
+      "name": "Éder Militão",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M046",
+      "name": "Antonio Rüdiger",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M047",
+      "name": "Jules Koundé",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M048",
+      "name": "Pau Cubarsí",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M049",
+      "name": "Ibrahima Konaté",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M050",
+      "name": "Cristian Romero",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M051",
+      "name": "Ronald Araújo",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M052",
+      "name": "Denzel Dumfries",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M053",
+      "name": "Theo Hernández",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M054",
+      "name": "Alejandro Balde",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M055",
+      "name": "Giovanni Di Lorenzo",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M056",
+      "name": "Manuel Akanji",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M057",
+      "name": "Gianluca Mancini",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M058",
+      "name": "Dayot Upamecano",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M059",
+      "name": "Marc Guéhi",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M060",
+      "name": "Jeremie Frimpong",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M061",
+      "name": "Pedri",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M062",
+      "name": "Vitinha",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M063",
+      "name": "Jude Bellingham",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M064",
+      "name": "Joshua Kimmich",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M065",
+      "name": "Rodri",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M066",
+      "name": "Federico Valverde",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M067",
+      "name": "Nicolò Barella",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M068",
+      "name": "Declan Rice",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M069",
+      "name": "Bruno Fernandes",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M070",
+      "name": "Moisés Caicedo",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M071",
+      "name": "Jamal Musiala",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M072",
+      "name": "João Neves",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M073",
+      "name": "Frenkie de Jong",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M074",
+      "name": "Kevin De Bruyne",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M075",
+      "name": "Florian Wirtz",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M076",
+      "name": "Dominik Szoboszlai",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M077",
+      "name": "Scott McTominay",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M078",
+      "name": "Ryan Gravenberch",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M079",
+      "name": "Hakan Çalhanoğlu",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M080",
+      "name": "Bruno Guimarães",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M081",
+      "name": "Martin Ødegaard",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M082",
+      "name": "Cole Palmer",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M083",
+      "name": "Alexis Mac Allister",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M084",
+      "name": "Bernardo Silva",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M085",
+      "name": "Enzo Fernández",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M086",
+      "name": "Sandro Tonali",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M087",
+      "name": "Aurélien Tchouaméni",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M088",
+      "name": "Adrien Rabiot",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M089",
+      "name": "Luka Modrić",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M090",
+      "name": "Manuel Locatelli",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M091",
+      "name": "Kylian Mbappé",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M092",
+      "name": "Erling Haaland",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M093",
+      "name": "Ousmane Dembélé",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M094",
+      "name": "Harry Kane",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M095",
+      "name": "Raphinha",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M096",
+      "name": "Mohamed Salah",
+      "available": false,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M097",
+      "name": "Vinícius Júnior",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M098",
+      "name": "Lamine Yamal",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M099",
+      "name": "Lautaro Martínez",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M100",
+      "name": "Michael Olise",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M101",
+      "name": "Bukayo Saka",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M102",
+      "name": "Khvicha Kvaratskhelia",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M103",
+      "name": "Victor Osimhen",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M104",
+      "name": "Luis Díaz",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M105",
+      "name": "Alexander Isak",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M106",
+      "name": "Robert Lewandowski",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M107",
+      "name": "Julián Álvarez",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M108",
+      "name": "Viktor Gyökeres",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M109",
+      "name": "Son Heung-min",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M110",
+      "name": "Marcus Thuram",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M111",
+      "name": "Christian Pulisic",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M112",
+      "name": "Paulo Dybala",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M113",
+      "name": "Rafael Leão",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M114",
+      "name": "Rodrygo",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M115",
+      "name": "Karim Benzema",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M116",
+      "name": "Antoine Griezmann",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M117",
+      "name": "Désiré Doué",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M118",
+      "name": "Rayan Cherki",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "M119",
+      "name": "Neymar",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "M120",
+      "name": "Lionel Messi",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B001",
+      "name": "Hugo Souza",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B002",
+      "name": "Weverton",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B003",
+      "name": "Rossi",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B004",
+      "name": "Fábio",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B005",
+      "name": "Sérgio Rochet",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B006",
+      "name": "Bento",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B007",
+      "name": "Everson",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B008",
+      "name": "João Ricardo",
+      "available": false,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B009",
+      "name": "Léo Jardim",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B010",
+      "name": "Cássio",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B011",
+      "name": "Gustavo Gómez",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B012",
+      "name": "Léo Pereira",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B013",
+      "name": "Alex Sandro",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B014",
+      "name": "Danilo",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B015",
+      "name": "Joaquín Piquerez",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B016",
+      "name": "Murilo",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B017",
+      "name": "Fabrício Bruno",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B018",
+      "name": "Arboleda",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B019",
+      "name": "Marcos Rocha",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B020",
+      "name": "Guilherme Arana",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B021",
+      "name": "Alexander Barboza",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B022",
+      "name": "Kaio Pantaleão",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B023",
+      "name": "Lucas Halter",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B024",
+      "name": "Mayke",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B025",
+      "name": "Wesley",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B026",
+      "name": "Giorgian de Arrascaeta",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B027",
+      "name": "Lucas Paquetá",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B028",
+      "name": "Jorge Carrascal",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B029",
+      "name": "Nicolás de la Cruz",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B030",
+      "name": "Maurício",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B031",
+      "name": "Andreas Pereira",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B032",
+      "name": "Alan Patrick",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B033",
+      "name": "Matheus Pereira",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B034",
+      "name": "Rodrigo Garro",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B035",
+      "name": "Gerson",
+      "available": false,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B036",
+      "name": "Memphis Depay",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B037",
+      "name": "Pedro",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B038",
+      "name": "Vitor Roque",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B039",
+      "name": "Hulk",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B040",
+      "name": "Gabriel Barbosa",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B041",
+      "name": "Yuri Alberto",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B042",
+      "name": "Kaio Jorge",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B043",
+      "name": "Luciano",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B044",
+      "name": "Calleri",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B045",
+      "name": "Luiz Araújo",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B046",
+      "name": "Bruno Henrique",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B047",
+      "name": "Everton Cebolinha",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B048",
+      "name": "Rayan",
+      "available": false,
+      "credit_status": "missing",
+      "error": null
+    },
+    {
+      "id": "B049",
+      "name": "Jhon Arias",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    },
+    {
+      "id": "B050",
+      "name": "Raphael Veiga",
+      "available": true,
+      "credit_status": "pending",
+      "error": null
+    }
+  ]
+}

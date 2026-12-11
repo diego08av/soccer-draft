@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: football-draft
+    runtime: docker
+    plan: free
+    numInstances: 1
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DRAFT_DB
+        value: /app/data/draft.db
+      - key: FRONTEND_DIST
+        value: /app/frontend/dist

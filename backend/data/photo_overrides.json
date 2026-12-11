@@ -1,0 +1,18 @@
+{
+  "M041": {
+    "reject_original": true,
+    "reason": "O PNG local contém um emblema, não um retrato. Preservado no cache, excluído do site até nova imagem com fonte vinculada."
+  },
+  "B008": {
+    "reject_original": true,
+    "reason": "A imagem local mostra uniforme e contexto de basquete, sem fonte vinculada ao goleiro do catálogo. Preservada para revisão."
+  },
+  "B035": {
+    "reject_original": true,
+    "reason": "A imagem local mostra outro contexto esportivo, sem fonte vinculada ao jogador de futebol do catálogo. Preservada para revisão."
+  },
+  "M096": {
+    "reject_original": true,
+    "reason": "A planilha aponta para Mohamed Salah (footballer, born 1956), um homônimo incompatível com o atleta do catálogo. Cache preservado; aguarda nova fonte."
+  }
+}

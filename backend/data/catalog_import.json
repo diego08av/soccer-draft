@@ -1,0 +1,13 @@
+{
+  "file": "football_draft_170_jogadores.xlsx",
+  "sha256": "c50879fa9e2dfa9935149da9e5be16c49966213c3090e0fd742c6863162cfc7a",
+  "count": 170,
+  "positions": {
+    "GK": 40,
+    "DEF": 45,
+    "MID": 40,
+    "FWD": 45
+  },
+  "imported_at": "2026-10-31T19:03:09.581368+00:00",
+  "rating_mode": "overall_only"
+}
